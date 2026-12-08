@@ -1,10 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
-<rect width="1024" height="1024" rx="230" fill="#ffffff"/>
-<path d="M92 512C210 330 360 250 512 250S814 330 932 512C814 694 664 774 512 774S210 694 92 512Z" fill="#f4f8fc" stroke="#1d4f91" stroke-width="44" stroke-linejoin="round"/>
-<circle cx="512" cy="512" r="190" fill="#1d4f91"/>
-<circle cx="512" cy="512" r="150" fill="#ffffff"/>
-<circle cx="512" cy="512" r="118" fill="#2a6fb8"/>
-<circle cx="512" cy="512" r="92" fill="none" stroke="#ffffff" stroke-width="10"/>
-<path d="M512 410l30 78 78 24-78 24-30 78-30-78-78-24 78-24z" fill="#ffffff"/>
-<circle cx="512" cy="512" r="20" fill="#0f2f5c"/>
+<rect width="1024" height="1024" fill="#1b7bd9"/>
+<circle cx="512" cy="512" r="288" fill="#fafafa" stroke="#0a1f35" stroke-width="34"/>
+<g fill="#0a1f35"><rect x="488" y="338" width="48" height="38"/><rect x="488" y="648" width="48" height="38"/><rect x="332" y="488" width="38" height="48"/><rect x="654" y="488" width="38" height="48"/></g>
+<circle cx="512" cy="512" r="128" fill="#fafafa" stroke="#0a1f35" stroke-width="32"/>
+<circle cx="512" cy="512" r="80" fill="#0a2d57"/>
 </svg>
